@@ -20,14 +20,17 @@ Install karma-cli globally: ```npm install -g karma-cli```
 Run karma from the root of the project with: ```karma start karma.conf.js```  
 
 ## Outline For The Workshop  
-These are the steps:  
-* step a: Overview of Project Structure
-* step b: Overview of Angular Architecture - $apply $digest $watch cycle
-* step c: Overview of The final project + unit tests (branch **step-final**)
-* step d: Explain workflow: work with terminal, install dependencies
+
+These area the intro steps:  
+* intro 1: Overview of Project Structure
+* intro 2: Overview of Angular Architecture - $apply $digest $watch cycle
+* intro 3: Overview of The final project + unit tests (branch **step-final**)
+* intro 4: Explain workflow: work with terminal, install dependencies
+* intro 5: Explain file naming convention: .mdl/.module, .ctrl, .drv, .tpl, .x.spec
 
 ### step 1: Youtube Videos Controller  
 creating Youtube Videos Controller (controller as html syntax)  
+Intro - best practice for controller (John papa)
 define controller in html  
 use data binding for displaying videos  
 use ng-repeat (or displaying videos)  
@@ -36,15 +39,36 @@ use ng-src (for thumbs)
 use ng-click (add, queue buttons)  
 use ng-module to create a component (youtube-videos)  
 use of pipe filter in data binding {{}}  
-(optional) - ng-hide
+practice one-time binding
+(optional) - ng-hide  
 
 **challenge**: branch step-1  
 **solution**: branch step-1-solution
 
 ### step 2: Youtube Media Directive  
 creating directive for a single youtube media  
+Intro - best practice for directive (John papa)
+using controllerAs  
+using template in a directive  
+using various scope properties (=, &)
 creating directive for a media-list (group of youtube media)  
+practice one-time binding
 
+**challenge**: branch step-2  
+**solution**: branch step-2-solution
+
+
+### step 3: Media Search Component  
+introducing ng-model
+using ng-model-options - debounce
+using ng-change  
+using ng-submit  
+using 3rd party - infinite scroll  
+add loadMore function to Youtube Videos
+
+
+**challenge**: branch step-3  
+**solution**: branch step-3-solution
 
 
 ### Bonus Sessions
