@@ -71,8 +71,24 @@ add loadMore function to Youtube Videos
 **solution**: branch step-3-solution
 
 
+### step 4: Services
+explain promise and relation to $http  
+creating the youtube search service  
+creating the YoutubeVideoInfo service  
+using angular.extend  
+adding constant as a developer key
+adding 3rd local storage to search service  
+Overview **google.api.loader** for an example of a "provider"  
+
+
+**challenge**: branch step-4  
+**solution**: branch step-4-solution
+
+
+
 ### Bonus Sessions
 These are extra bonus session when time permits:  
 * step 1: walkthrough gulp.js eco-system
 * step 2: walkthrough karma, karma plugins and karma workflow, angular-mocks
-* step 3: end to end with protractor (short introduction TODO)
+* step 3: end to end with protractor (short introduction TODO)  
+* step 4: debugging tests 
