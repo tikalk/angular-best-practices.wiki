@@ -21,11 +21,30 @@ Run karma from the root of the project with: ```karma start karma.conf.js```
 
 ## Outline For The Workshop  
 These are the steps:  
-* step 1: Overview of Project Structure
-* step 2: Overview of Angular Architecture - $apply $digest $watch cycle
-* step 3: Overview of The final project + unit tests (branch **step-final**)
-* step 4: Explain workflow: work with terminal, install dependencies
-* step 5: 
+* step a: Overview of Project Structure
+* step b: Overview of Angular Architecture - $apply $digest $watch cycle
+* step c: Overview of The final project + unit tests (branch **step-final**)
+* step d: Explain workflow: work with terminal, install dependencies
+
+### step 1: Youtube Videos Controller  
+creating Youtube Videos Controller (controller as html syntax)  
+define controller in html  
+use data binding for displaying videos  
+use ng-repeat (or displaying videos)  
+use ng-class (for videos) 
+use ng-src (for thumbs)  
+use ng-click (add, queue buttons)  
+use ng-module to create a component (youtube-videos)  
+use of pipe filter in data binding {{}}  
+* optional - ng-hide
+
+**challenge**: branch step-1  
+**solution**: branch step-1-solution
+
+### step 2: Youtube Media Directive  
+creating directive for a single youtube media  
+creating directive for a media-list (group of youtube media)  
+
 
 
 ### Bonus Sessions
