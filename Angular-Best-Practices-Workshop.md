@@ -36,7 +36,7 @@ use ng-src (for thumbs)
 use ng-click (add, queue buttons)  
 use ng-module to create a component (youtube-videos)  
 use of pipe filter in data binding {{}}  
-* optional - ng-hide
+(optional) - ng-hide
 
 **challenge**: branch step-1  
 **solution**: branch step-1-solution
