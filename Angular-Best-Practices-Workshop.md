@@ -82,8 +82,15 @@ Overview **google.api.loader** for an example of a "provider"
 
 
 **challenge**: branch step-4  
-**solution**: branch step-4-solution
+**solution**: branch step-4-solution   
 
+### step 5: Routing
+adding drawer module (experiment with $watch)  
+adding ngRoute
+
+
+**challenge**: branch step-5  
+**solution**: branch step-5-solution  
 
 
 ### Bonus Sessions
