@@ -87,11 +87,15 @@ Overview **google.api.loader** for an example of a "provider"
 ### step 5: Routing
 adding drawer module (experiment with $watch)  
 adding ngRoute
-
+Introduce resolve (but don't use it for solution)
+adding youtube video - as a new route (TODO)
 
 **challenge**: branch step-5  
 **solution**: branch step-5-solution  
 
+
+### step 6: Routing with UI-Router  
+converting ng-route to **ui-router**(TODO)
 
 ### Bonus Sessions
 These are extra bonus session when time permits:  
