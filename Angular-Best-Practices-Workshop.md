@@ -99,6 +99,7 @@ converting ng-route to **ui-router**
 Adding YoutubeVideo (module) for displaying an info page for a media
 introduce resolve and use before displaying youtube.video  
 adding ngSanitize service for binding html  
+updating href to using sref  
 
 **challenge**: branch step-6  
 **solution**: branch step-6-solution
