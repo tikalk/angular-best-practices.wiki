@@ -4,10 +4,12 @@ The workshop follows best practices for developing a client based app with angul
 * creating and attaching components (directives)
 * understanding angular services 
 * using 3rd party libs with angular
-* using ui-router for navigation
+* using ui-router for navigation  
+* using ES5 standards 
 * unit testing with karma, jasmine & angular mocks
 (* optional) understanding gulp build system
 
+The best practices are based on [john papa's angular style guide](https://github.com/johnpapa/angular-styleguide)  
 ## Environment Setup  
 These should be installed:  
 * Install NodeJS - http://nodejs.org/  
@@ -102,7 +104,18 @@ adding ngSanitize service for binding html
 updating href to using sref  
 
 **challenge**: branch step-6  
-**solution**: branch step-6-solution
+**solution**: branch step-6-solution  
+
+### step 7: Advanced Directives With External Api  
+creating the youtube-player directive   
+* understand with $watch  
+* removing $watch and creating the correct service function (after the youtube-player service creation)  
+* using scope.$apply to come back to angular's context  
+creating the youtube-player settings service  
+
+(!) experiment with jasmine testing for youtube-player settings service  
+(!) creating the player resizer
+
 
 ### Bonus Sessions
 These are extra bonus session when time permits:  
