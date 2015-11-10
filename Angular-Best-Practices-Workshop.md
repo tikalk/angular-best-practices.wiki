@@ -7,11 +7,13 @@ The workshop follows best practices for developing a client based app with angul
 * using ui-router for navigation  
 * using ES5 standards 
 * unit testing with karma, jasmine & angular mocks
-(* optional) understanding gulp build system
-
-## Table Of Contents  
+(* optional) understanding gulp build system 
  
 The best practices are based on [john papa's angular style guide](https://github.com/johnpapa/angular-styleguide)  
+
+## Table Of Contents  
+[Environment Setup](#Environment Setup)
+
 ## Environment Setup  
 These should be installed:  
 * Install NodeJS - http://nodejs.org/  
