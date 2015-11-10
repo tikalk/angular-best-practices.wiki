@@ -9,6 +9,8 @@ The workshop follows best practices for developing a client based app with angul
 * unit testing with karma, jasmine & angular mocks
 (* optional) understanding gulp build system
 
+## Table Of Contents  
+ 
 The best practices are based on [john papa's angular style guide](https://github.com/johnpapa/angular-styleguide)  
 ## Environment Setup  
 These should be installed:  
@@ -25,10 +27,10 @@ Run karma from the root of the project with: ```karma start karma.conf.js```
 
 These area the intro steps:  
 * intro 1: Overview of Project Structure
-* intro 2: Overview of Angular Architecture - $apply $digest $watch cycle
-* intro 3: Overview of The final project + unit tests (branch **step-final**)
-* intro 4: Explain workflow: work with terminal, install dependencies
-* intro 5: Explain file naming convention: .mdl/.module, .ctrl, .drv, .tpl, .x.spec
+* intro 2: Overview of The final project + unit tests (branch **step-final**)
+* intro 3: Explain workflow: work with terminal, install dependencies
+* intro 4: Explain file naming convention: .mdl/.module, .ctrl, .drv, .tpl, .x.spec  
+* intro 5: Overview of Angular Architecture - $apply $digest $watch cycle  
 
 ### step 1: Youtube Videos Controller  
 creating Youtube Videos Controller (controller as html syntax)  
