@@ -12,7 +12,17 @@ The workshop follows best practices for developing a client based app with angul
 The best practices are based on [john papa's angular style guide](https://github.com/johnpapa/angular-styleguide)  
 
 ## Table Of Contents  
-[Environment Setup](#Environment Setup)
+[Environment Setup](#environment-Setup)  
+[Instructions for Windows if karma doesn't work](#instructions-for-Windows-if-karma-doesn't-work)  
+[Outline For The Workshop](#outline-for-the-workshop)  
+[step 1: Youtube Videos Controller](#step-1:-youtube-videos-controller)  
+[step 2: Youtube Media Directive](#step-2:-youtube-media-directive)  
+[step 3: Media Search Component](#step-3:-media-search-component)  
+[step 4: Services](#step-4:-services)  
+[step 5: Routing](#step-5:-routing)  
+[step 6: Routing with UI-Router](#step-6:-routing-with-ui-router)  
+[step 7: Advanced Directives With External Api](#step-7:-advanced-directives-with-external-api)  
+[Bonus Sessions](#bonus-sessions)  
 
 ## Environment Setup  
 These should be installed:  
