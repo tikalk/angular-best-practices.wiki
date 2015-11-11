@@ -99,6 +99,7 @@ using angular.extend
 adding constant as a developer key
 adding 3rd local storage to search service  
 Overview **google.api.loader** for an example of a "provider"  
+explain "config" phase  
 
 
 **challenge**: branch step-4  
