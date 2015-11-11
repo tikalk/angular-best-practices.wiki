@@ -24,6 +24,10 @@ The best practices are based on [john papa's angular style guide](https://github
 [step 7: Advanced Directives With External Api](#step-7-advanced-directives-with-external-api)  
 [Bonus Sessions](#bonus-sessions)  
 
+## Guide Helpers  
+code may include helper comments in this format:  
+```// ? => context might change due to js behavior"```  
+
 ## Environment Setup  
 These should be installed:  
 * Install NodeJS - http://nodejs.org/  
