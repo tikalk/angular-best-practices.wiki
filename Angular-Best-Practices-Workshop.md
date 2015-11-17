@@ -125,12 +125,17 @@ updating href to using sref
 **challenge**: branch step-6  
 **solution**: branch step-6-solution  
 
-### step 7: Advanced Directives With External Api  
+### step 7: Advanced Stuff    
 creating the youtube-player directive   
-* understand with $watch  
-* removing $watch and creating the correct service function (after the youtube-player service creation)  
-* using scope.$apply to come back to angular's context  
-creating the youtube-player settings service  
+Making the youtube player work  
+Create the YoutubePlayer module:  
+
+* understand $q in **youtube.player.api.srv.js**  
+* overview the youtube-player directive  
+* understand scope.$apply in youtube-player directive  
+* understand and write $watch in **player.resizer.directive.js**  
+* practice bindToController in youtube.media.drv.js (if not done already)  
+~~creating the youtube-player settings service~~  
 
 (!) experiment with jasmine testing for youtube-player settings service  
 (!) creating the player resizer
