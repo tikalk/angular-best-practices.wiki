@@ -21,7 +21,7 @@ The best practices are based on [john papa's angular style guide](https://github
 [step 4: Services](#step-4-services)  
 [step 5: Routing](#step-5-routing)  
 [step 6: Routing with UI-Router](#step-6-routing-with-ui-router)  
-[step 7: Advanced Directives With External Api](#step-7-advanced-directives-with-external-api)  
+[step 7: Advanced Directives With External Api](#step-7-advanced-stuff)  
 [Bonus Sessions](#bonus-sessions)  
 
 ## Guide Helpers  
