@@ -37,7 +37,10 @@ These should be installed:
 
 ### Instructions for Windows if karma doesn't work
 Install karma-cli globally: ```npm install -g karma-cli```  
-Run karma from the root of the project with: ```karma start karma.conf.js```  
+Run karma from the root of the project with: ```karma start karma.conf.js```  or ```gulp test```
+2 operations need to be changed at gulp/test.js:  
+* update the "/karma.conf.js" to - "\\karma.conf.js"  
+* update: __dirname.replace('\\gulp', '');  
 
 ## Outline For The Workshop  
 
