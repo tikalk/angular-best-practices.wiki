@@ -65,6 +65,8 @@ use of pipe filter in data binding {{}}
 practice one-time binding
 (optional) - ng-hide  
 
+COMMENTS:  
+reduce bindings - and show examples  
 **challenge**: branch step-1  
 **solution**: branch step-1-solution
 
