@@ -24,6 +24,8 @@ The best practices are based on [john papa's angular style guide](https://github
 [step 7: Advanced Directives With External Api](#step-7-advanced-stuff)  
 [Bonus Sessions](#bonus-sessions)  
 
+**Each challenge stepX branch, includes a README.md with the challenge's description to achieve.**
+
 ## Guide Helpers  
 code may include helper comments in this format:  
 ```// ? => context might change due to js behavior"```  
